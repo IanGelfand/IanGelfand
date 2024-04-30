@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ian Gelfand</h1>
 <h3 align="center">I am a Fullstack Web Developer that enjoys building unique and fun projects for people to enjoy.</h3>
 
-- 👨‍💻 All of my projects are available at [gelfandian.com](gelfandian.com)
+- 👨‍💻 All of my projects are available at [gelfandian.com](https://gelfandian.com)
 
 - 📫 How to reach me **gelfandian@gmail.com**
 
